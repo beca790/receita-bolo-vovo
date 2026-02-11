@@ -1,0 +1,100 @@
+li {
+    margin-bottom: 6px;
+}
+.titulo-receita {
+    color:#5d4037;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 10px;
+    font-family: 'Dancing Script', cursive;
+}
+
+.subtitulo {
+    color: #D2691E; /* Cor de canela/caramelo*/
+    border-bottom: 2px solid #D2691E;
+    width:fit-content; /* Faz a linha de baixo acompanhar o tamanho do texto*/
+    margin-top: 20px;
+    padding-bottom: 5px;
+}
+
+ul li:hover {
+    color: #D2691E;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s; /* Deixa a mudança suave, não um susto*/
+}
+
+body {
+    background-color: #fdf2e9; /* Fundo creme suave */
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.cartao-receita {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 600px;
+    border-left: 10px solid #8B4513; /* Detalhe lateral elegante */
+    transition: transform 0.5s ease;
+}
+
+.cartao-receita:hover {
+    transform: translateY(-5px);
+}
+
+input[type="checkbox"]:checked + label {
+    text-decoration: line-through;
+    color: #a0a0a0;
+    opacity: 0.6;
+    font-style: italic;
+}
+
+input[type="checkbox"]:checked + label {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+label {
+    cursor: pointer;
+}
+
+ul, ol {
+    list-style: none;
+    padding-left: 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+.rodape-receita {
+    text-align: center;
+    color: #5d4037;
+    font-family: 'Arial', sans-serif;
+}
+
+.botao-imprimir {
+    background-color: #8B4513;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px 0;
+    transition: background 0.3s;
+}
+
+.botao-imprimir:hover {
+    background-color: #D2691E;
+}
+
+.assinatura {
+    font-size: 12px;
+    opacity: 0.7;
+}
